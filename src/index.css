@@ -1,0 +1,146 @@
+:root {
+  color-scheme: light;
+  --bg: #f7f2e8;
+  --surface: #fffdf8;
+  --surface-soft: #f9f3e9;
+  --ink: #241f1c;
+  --muted: #726a62;
+  --line: #e6dccb;
+  --pine: #145c46;
+  --pine-soft: #e4efe8;
+  --berry: #a7283c;
+  --berry-soft: #f8e5e6;
+  --gold: #b98b3c;
+  --focus: #145c46;
+  --focus-ring: rgba(20, 92, 70, 0.18);
+  --btn-bg: #145c46;
+  --btn-bg-hover: #0d4333;
+  --btn-fg: #fffdf8;
+  --btn-shadow: rgba(20, 92, 70, 0.4);
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --shadow-sm:
+    0 1px 2px rgba(60, 45, 30, 0.05), 0 10px 24px -18px rgba(60, 45, 30, 0.35);
+  --shadow-md: 0 26px 50px -34px rgba(60, 45, 30, 0.5);
+  --font-sans:
+    ui-sans-serif, system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-display:
+    'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia,
+    'Times New Roman', serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  font: 17px/1.55 var(--font-sans);
+  color: var(--ink);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #0f1412;
+    --surface: #151c18;
+    --surface-soft: #1b2420;
+    --ink: #f3eee5;
+    --muted: #a49d93;
+    --line: #2b3631;
+    --pine: #8fd0b0;
+    --pine-soft: #1b2f27;
+    --berry: #ef9aa4;
+    --berry-soft: #33201f;
+    --gold: #d9b06b;
+    --focus: #8fd0b0;
+    --focus-ring: rgba(143, 208, 176, 0.22);
+    --btn-bg: #8fd0b0;
+    --btn-bg-hover: #b0e3c9;
+    --btn-fg: #0c1512;
+    --btn-shadow: rgba(0, 0, 0, 0.5);
+    --shadow-sm:
+      0 1px 2px rgba(0, 0, 0, 0.35), 0 12px 26px -20px rgba(0, 0, 0, 0.7);
+    --shadow-md: 0 26px 50px -34px rgba(0, 0, 0, 0.8);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  font: inherit;
+  color: var(--ink);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(820px 520px at 88% -8%, rgba(167, 40, 60, 0.09), transparent 62%),
+    radial-gradient(760px 480px at 2% 4%, rgba(20, 92, 70, 0.1), transparent 62%);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-image:
+      radial-gradient(820px 520px at 88% -8%, rgba(239, 154, 164, 0.08), transparent 62%),
+      radial-gradient(760px 480px at 2% 4%, rgba(143, 208, 176, 0.07), transparent 62%);
+  }
+}
+
+h1,
+h2,
+p,
+dl,
+dd {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  color: var(--ink);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--surface);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
